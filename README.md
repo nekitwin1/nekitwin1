@@ -1,16 +1,14 @@
-## Hi there 👋
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://i.pinimg.com/originals/1c/c5/84/1cc5841e19dd11f53dc3cf3968cb32e2.gif">
+ <source media="(prefers-color-scheme: light)" srcset="https://i.pinimg.com/736x/4a/57/e8/4a57e87c68ed9e718e47f950a87fc732.jpg">
+ <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
+</picture>
 
-<!--
-**nekitwin1/nekitwin1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+Greetings, My name is Nikita. I'm beginner developer from Russia. I can code on C#, Python and SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+> A person grows once they are able to defeat their weaker self.
+
+— Diavolo from JJBA
